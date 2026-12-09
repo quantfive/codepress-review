@@ -9,6 +9,8 @@
 
 A turnkey GitHub Action for automatic, inline code review on every Pull Request using LLMs (OpenAI, Anthropic, Google Gemini, Cohere, Mistral, Groq, DeepSeek, and more).
 
+Built by [CodePress](https://codepress.dev) — see [codepress.dev/ai-code-review](https://codepress.dev/ai-code-review).
+
 ## Features
 
 - 🤖 **Autonomous AI Agent**: Intelligent agent that explores code, verifies claims, and posts actionable feedback
